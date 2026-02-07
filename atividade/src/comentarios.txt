@@ -1,0 +1,28 @@
+import fastify = require('fastify')
+
+const app = fastify()
+
+// GET , POST, PUT, PATCH, DELETE
+
+// http://localhost:3000/ -> GET
+// http://localhost:3000/ -> POST
+
+app.get('/hello', () => {
+  return 'Hello World'
+}) // primeiro o que vai procurar depois da barra, depois o que vai executar a função
+
+app
+  .listen({
+    // escutando uma porta
+    port: 3333,
+  })
+  .then(() => {
+    // then = quando o servidor estiver rodando
+    console.log('HTTP server running on http://localhost:3333')
+  })
+
+// npx tsc . para converter o arquivo em js
+//  tsx -> typescript + javascript usar só em desenvolvimento em produção não
+
+// EcmaScript Lint - ESLint
+// padrão para desenvolvimento de javascript
